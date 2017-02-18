@@ -1,2 +1,2 @@
 Welcome to the decoFree wiki!
-* Test
+* [Le monde](Le-monde)
